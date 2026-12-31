@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@500;800&display=swap");
+
+:root {
+    --amarelo: #f4d04e;
+    --branco: #fff;
+    --preto: #111;
+    --cinza: #6b6b6b;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: var(--amarelo);
+    color: var(--preto);
+    font-family: "Figtree", sans-serif;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.container {
+    width: 100%;
+    max-width: 384px;
+}
+
+/* div de trás: a sombra preta */
+.card-shadow {
+    background: #000;
+    border-radius: 20px;
+    transform: translate(8px, 8px);
+}
+
+/* box branca, deslocada de volta para o centro */
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 23px;
+    background: var(--branco);
+    border: 1px solid var(--preto);
+    border-radius: 20px;
+    transform: translate(-8px, -8px);
+}
+
+.card-image {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.card-tag {
+    padding: 4px 12px;
+    background: var(--amarelo);
+    border-radius: 4px;
+    font-size: 0.875rem;
+    font-weight: 800;
+}
+
+.card-date {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.card-title a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.card-title a:hover,
+.card-title a:focus-visible {
+    color: var(--amarelo);
+}
+
+.card-description {
+    color: var(--cinza);
+    font-size: 1rem;
+}
+
+.card-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.author-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author-name {
+    font-size: 0.875rem;
+    font-weight: 800;
+}
+
+/* celular */
+@media (max-width: 430px) {
+    .card-tag,
+    .card-date {
+        font-size: 0.75rem;
+    }
+
+    .card-title {
+        font-size: 1.25rem;
+    }
+
+    .card-description {
+        font-size: 0.875rem;
+    }
+}
